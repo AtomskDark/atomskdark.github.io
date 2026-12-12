@@ -80,3 +80,35 @@ section{padding:44px 0}.cards{grid-template-columns:1fr}
 }
 @media(max-width:450px){body{font-size:16px}nav{font-size:13px}.feature{padding:18px}.filters button{padding:8px;font-size:13px}figcaption{font-size:10px}.scope .row{font-size:14px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}button,.btn{transition:background .16s}}
+
+/* Public project catalogue */
+html{scroll-padding-top:22px}
+.jump{display:flex;gap:8px;flex-wrap:wrap;padding:20px 0;border-top:1px solid var(--line)}
+.jump a{padding:9px 13px;font-weight:600;font-size:14px;border:1px solid var(--line);border-radius:6px;text-decoration:none}
+.jump a:hover{background:#e6ede0}
+.chapter{margin:65px 0 22px;padding-top:28px;border-top:1px solid var(--line)}
+.chapter h2{font-size:clamp(34px,4.6vw,55px);max-width:22ch}
+.spotlight{border-radius:18px;background:#143630;color:var(--paper);display:grid;grid-template-columns:1.2fr 1fr;gap:26px 44px;padding:clamp(22px,4vw,50px)}
+.spotlight small{color:var(--light)}
+.folio{padding:26px;border-radius:12px;background:#faf7ee;color:var(--ink);align-self:center;box-shadow:6px 6px 0 var(--orange)}
+.folio small{color:#375d53}
+h4{font-size:24px;line-height:1.12;letter-spacing:-.035em;margin:12px 0}
+.folio ol{padding-left:22px;margin-bottom:0}
+.folio li::marker{color:#a63513;font-weight:700}
+.wide{grid-column:1/-1;border-top:1px solid #ffffff50;padding-top:20px;font-size:15px}
+.cards article{display:flex;flex-direction:column}
+.cards article p:last-child{font-size:15.5px;padding-top:14px;border-top:1px solid #14363038}
+.cards article h3{line-height:1.1}
+.cards article:target,.spotlight:target{outline:3px solid var(--orange)}
+.cards article:nth-child(n+5){background:#f1eee4}
+.casefoot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:-16px;font-size:14px;font-weight:650}
+.choices{display:grid;gap:7px;margin:18px 0}
+.choices button{text-align:left;background:var(--paper)}
+.choices button[aria-pressed=true]{background:var(--ink)}
+#feedback{font-weight:600}
+#copyLesson{margin:16px 0 6px}
+#copied{display:block}
+.after{max-width:78ch;margin:26px 0 0}
+.lesson .panel h3{font-size:30px}
+@media(max-width:850px){.spotlight{grid-template-columns:1fr}.jump a{font-size:13px;padding:8px}.folio{padding:19px}.chapter{margin-top:42px}}
+@media print{nav,.jump,.actions,.casefoot,.choices,button,footer{display:none}.cards,.spotlight,.feature,.two{display:block}.cards article,.feature,.spotlight,.folio{break-inside:avoid;background:white!important;color:black!important;border:1px solid #aaa;margin:12px 0}.hero figure{display:none}small{color:inherit!important}}

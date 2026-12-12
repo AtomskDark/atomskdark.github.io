@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oscar Comparan | Applied AI &amp; Home Systems · ETH9 Studio</title>
-<meta name="description" content="Oscar Comparan’s portfolio in Pasadena, CA. Try a sales workflow and a stereo audio experiment, and explore home networking, local AI and operations projects.">
+<meta name="description" content="Oscar Comparan’s portfolio in Pasadena, CA. Explore practical AI for small businesses, veterinary documentation, software prototypes, home networks and an interactive workshop.">
 <meta name="theme-color" content="#faf7ee">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=studio2">
+<link rel="stylesheet" href="styles.css?v=studio3">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap">
 <a class="brand" href="#top"><img src="favicon.svg" alt=""> ETH9 Studio</a>
-<nav aria-label="Portfolio"><a href="#work">Projects</a><a href="#approach">Approach</a><a href="#background">Experience</a><a href="#community">Local work</a></nav>
+<nav aria-label="Portfolio"><a href="#directory">Projects</a><a href="#lesson">Workshop</a><a href="#background">Experience</a><a href="#community">Local work</a></nav>
 <a href="https://github.com/AtomskDark">GitHub <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;width:0.82em;height:0.82em"><path d="M2 14 14 2M3 2h11v11"/></svg></a>
 </header>
 <main id="main">
 <div class="wrap hero">
 <div><div class="kicker">Pasadena, California</div>
 <h1 style="font-size:clamp(48px,min(18vw, max(8.6vw,66px)),114px)">Oscar<br>Comparan<span>.</span></h1>
-<p>I build small tools for the work I know, from dealership follow-ups to veterinary checklists. At home, I set up private networks and experiment with local AI.</p>
-<div class="actions"><a class="btn" href="#work">Try the demos ↓</a><a href="#background">My background <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;width:0.82em;height:0.82em"><path d="M2 14 14 2M3 2h11v11"/></svg></a></div>
+<p>I use AI to help with work I’ve done firsthand, from following up with car buyers to organizing veterinary references. I build small tools, look for mistakes and write guides people can use on their own.</p>
+<div class="actions"><a class="btn" href="#work">Try the demos ↓</a><a href="#oncology">Oncology case study <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;width:0.82em;height:0.82em"><path d="M2 14 14 2M3 2h11v11"/></svg></a></div>
 </div>
 <figure><svg viewBox="0 0 550 465" role="img" aria-label="Illustration of a vintage desktop computer displaying a stereo signal, connected to a home server" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -57,12 +57,14 @@
 <path d="M36 117h32m-16-16v32m390-43h40m-20-20v40m17 19h20m-10-10v20" fill="none"/>
 </g></svg><figcaption><span>Fig. 01 &nbsp; / &nbsp; Home lab</span><span>AtomskDark</span></figcaption></figure>
 </div>
+<div class="wrap jump" id="directory" role="navigation" aria-label="Project index"><a href="#work">Live demos</a><a href="#veterinary">Veterinary work</a><a href="#business">Business operations</a><a href="#software">Software &amp; testing</a><a href="#lab">Systems &amp; local AI</a><a href="#creative">Creative work</a><a href="#lesson">Sample workshop</a></div>
 <section id="work" class="wrap">
 <div class="kicker">Selected projects</div><h2>Two tools you can try.</h2>
 <article class="feature dark"><div><small>01 &nbsp; / &nbsp; Automotive sales</small>
 <h3>Who needs a reply today?</h3>
 <p>In internet sales, a pricing question and a confirmed appointment can look equally urgent in a crowded inbox. I used ChatGPT Projects to organize lead histories, flag missing details and draft follow-ups.</p>
-<p>I checked the CRM and approved pricing before sending a reply. Try filtering these fictional leads to see what needs a second look.</p></div>
+<p>I wrote reusable instructions for comparing daily activity reports with the latest CRM notes. I kept queue planning separate from drafting a customer’s message. A newer update could cancel a task, and a draft never counted as a completed contact.</p>
+<p>Before sending, I checked contact permissions, stock and manager-approved pricing. Try filtering these fictional leads to see what needs a second look.</p></div>
 <div class="panel"><div class="row"><b>Follow-up queue</b><small>Sample data</small></div>
 <div class="filters" role="group" aria-label="Filter sample leads"><button data-filter="all" aria-pressed="true">All leads</button><button data-filter="reply" aria-pressed="false">Follow up</button><button data-filter="verify" aria-pressed="false">Verify first</button></div>
 <ul id="queue">
@@ -70,26 +72,127 @@
 <li data-kind="verify"><b>Sam · Price request</b>Check the approved quote before drafting a reply.</li>
 <li data-kind="verify"><b>Jordan · Trade-in</b>Check whether the appraisal team received the photos.</li>
 </ul><div id="queue-count" role="status">Showing 3 illustrative leads</div></div></article>
-<article class="feature"><div><small>02 &nbsp; / &nbsp; Audio prototype</small><h3>One pitch, two ears.</h3>
+<article class="feature"><div><small>02 &nbsp; / &nbsp; Elysium audio prototype</small><h3>One pitch, two ears.</h3>
 <p>I wanted to hear what changes when each ear gets a slightly different tone. I chose the comparison and asked for an offline tool with adjustable tones and WAV export. Codex generated the code and checked the exported frequencies.</p>
-<p>This small version keeps the center at 200 Hz. Try zero, then a 6 Hz difference. Use stereo headphones at low volume.</p></div>
+<p>The full prototype repeats the same ambient track in both halves of a comparison. That lets me change one thing at a time and check each channel separately.</p><p>This small version keeps the center at 200 Hz. Try zero, then a 6 Hz difference. Use stereo headphones at low volume.</p></div>
 <div class="panel scope">
 <div class="row"><small>Left <span id="left">197</span> Hz</small><small style="color:#ff9c73">Right <span id="right">203</span> Hz</small></div>
 <svg viewBox="0 0 400 132" aria-label="Left and right tones over 40 milliseconds" role="img"><g fill="none" stroke-width="2.5"><path id="lwave" stroke="#b8edcb"/><path id="rwave" stroke="#ff9269"/></g></svg>
 <label for="gap" class="row">Tone difference <output id="hz" for="gap">6 Hz</output></label><input id="gap" type="range" min="0" max="20" value="6">
 <div class="row"><button id="play">▶ Play 5 seconds</button><small id="sound" role="status">Stereo preview</small></div></div></article>
 <noscript>Enable JavaScript to filter sample leads and play the audio preview.</noscript>
-<h2 style="margin-top:64px">More from my workbench.</h2>
+<div class="chapter" id="veterinary"><div class="kicker">Veterinary operations</div><h2>From instrument packs to the oncology desk.</h2></div>
+<article class="case spotlight" id="oncology">
+<div><small>November 2026 · Training draft</small><h3>Oncology Desk Quick Map</h3>
+<p>A staff member looking for an estimate template needs to know when a familiar-looking template is the wrong one. I wanted the first page to answer that question quickly, even during a busy shift.</p>
+<p><b>What I did.</b> I organized the reference around the questions staff would ask at the desk. Which protocol and variant is in the record? Which cycle and week? Is there a matching template, or does this require a manual check?</p>
+<p>I used AI to help turn the reference material into a one-page map, then reviewed the exceptions. I flagged a missing template for one variant and separated visits that needed manual review. A similar name alone was never enough to justify a substitution.</p></div>
+<div class="folio"><small>Reference set &nbsp; / &nbsp; v1.1</small>
+<h4>One source, four ways to use it</h4>
+<ol><li><b>Desk map · 1 page</b>Find the relevant week and the exception next to it.</li><li><b>Training packet · 4 pages</b>Walk through the lookup process with a new team member.</li><li><b>Phone reference · 5 pages</b>Read a smaller section without zooming around a full sheet.</li><li><b>Offline HTML guide</b>Jump to a week, edit saved labels or print the current view.</li></ol></div>
+<p class="wide"><b>Review boundary.</b> This is a draft for administrative training. Staff must check current records and approved procedures. Clinical decisions stay with qualified staff. I haven’t measured adoption or time saved.</p>
+</article>
 <div class="cards">
-<article><small>Home networking · Personal setup</small><h3>A library I can take with me</h3><p>I set up a Windows media server and used Tailscale to reach it from my phone. The service listens locally, and I verified that I could open it through my private network. I also configured scheduled backups.</p></article>
-<article><small>Game tools · AI-assisted prototype</small><h3>Checking a damage calculator</h3><p>I picked Aragon’s Throne and Liberty workbook as a reference for a build comparison tool. Codex translated the formulas and checked 121 saved values across 11 examples. They matched within rounding.</p><p>That checks the translation. Game balance can change, so I’d still compare a prediction with actual combat results.</p></article>
-<article><small>Veterinary operations · Staff references</small><h3>From a pack list to a checklist</h3><p>As an instrument technician, I made offline HTML guides, printable procedures and interactive instrument checklists. QR codes gave staff another way to find a guide when they needed it.</p></article>
-<article><small>Local AI · Home lab</small><h3>Working with 8 GB of VRAM</h3><p>I configured Ollama and Qwen for local text experiments. For images, I trained a small LoRA model with OneTrainer and compared six checkpoints in my workflow. I’m still working on consistency across images.</p></article>
-</div>
-<details><summary>TheMacroTracker · Web and Android prototype</summary><p>I defined the diary, history and backup requirements and used Codex to develop a React and TypeScript prototype. It includes JSON export and an Android debug build. The AI interface is a mock-up.</p></details>
-<details><summary>Product photography · Consistent backgrounds</summary><p>I chose a reference image, directed AI-assisted background edits across several product photos, then created a reusable background texture. My review focuses on the edges, shadows and details that distinguish each product.</p></details>
-<details><summary>Research · Organizing supporting documents</summary><p>I’ve helped organize administrative submissions by matching requirements to documents, creating an evidence index and tracking open questions. I keep private records out of public examples.</p></details>
+<article id="packs"><small>Offline prototype · HTML &amp; JavaScript</small><h3>A searchable instrument binder</h3>
+<p>I wanted staff to be able to find a pack on a phone, check its contents and see the relevant preparation notes without carrying a binder between rooms.</p>
+<p><b>My part.</b> I specified a searchable pack list, instrument-by-instrument checks, a way to add packs and browser-local storage. I worked with AI on the offline prototype and prepared QR-accessible references and printable procedures.</p>
+<p><b>What I caught.</b> The first mobile version showed a sample pack but left out material from the source binders. I flagged the missing images and entries. A working search box was only one part of acceptance. The contents still needed reconciliation.</p></article>
+<article id="handoff"><small>On the job · Instrument processing</small><h3>What’s ready for the next shift?</h3>
+<p>A late case could change the queue for the whole department. Something already cleaned could still be waiting on drying, packing or sterilization.</p>
+<p><b>My part.</b> I tracked open packs, prioritized reprocessing, checked cart and room restocking, and organized daily and weekly preparation tasks. I also mapped where supplies belonged as they moved from intake through storage.</p>
+<p><b>Handoff example.</b> “Packed, waiting for the next load” tells the next person what to do. “Done” leaves them guessing. That distinction shaped the way I wrote the checklists.</p></article></div><div class="chapter" id="business"><div class="kicker">Business operations</div><h2>From inquiry to handoff.</h2></div>
+<div class="cards">
+<article id="cleaning"><small>Website demo · GitHub Pages</small><h3>A cleaning quote ready for review</h3>
+<p>A customer asking “How much?” might leave out the service, location or frequency. I directed an AI-assisted redesign that put service packages and a quote form on a mobile-friendly page.</p>
+<p>I chose to prepare an email from the form so the customer could review the details and send it in their own mail app. The page also provides a fallback if the app doesn’t open.</p>
+<p>I kept a backup branch before changing the homepage. The result was a demo with an email handoff. It didn’t include automated booking or a lead database.</p></article>
+<article id="parts"><small>Operations · EasyRO &amp; Excel</small><h3>Keeping parts records useful</h3>
+<p>I supported automotive parts businesses working with EasyRO. A parts lookup was only as useful as the description, customer information and inventory records behind it.</p>
+<p>I updated parts and inventory records, improved the Excel workflows used alongside the system, and helped write operating procedures and training documentation.</p>
+<p>In separate fulfillment work, I checked outgoing inventory against orders and compared freight options. Both jobs depended on finding discrepancies before the next person inherited them.</p></article>
+<article id="evidence"><small>Research · Document preparation</small><h3>A checklist with evidence attached</h3>
+<p>For administrative submissions, I helped turn a long list of requirements into a working index. Each item needed a supporting document, a reason it belonged and a status.</p>
+<p>I used AI to help sort the material and draft summaries, then checked the source documents, identified gaps and organized the submission order.</p>
+<p>I tracked what was prepared and what was submitted separately. The index helps someone retrace a claim to a source. The receiving organization decides the outcome.</p></article>
+<article id="support"><small>Retail technology · Repair intake</small><h3>Explaining a device problem</h3>
+<p>At Geek Squad, I helped customers describe symptoms and coordinated service intake. In phone repair, I also performed screen and battery replacements.</p>
+<p>I documented the reported problem, explained service options and kept the customer informed. I learned to separate what I could reproduce from what I still suspected.</p>
+<p>I use that same distinction in software troubleshooting. A symptom, a possible cause and a confirmed fix belong in separate notes.</p></article></div><div class="casefoot"><a href="#directory">↑ Project index</a><a href="#lesson">Try the workshop ↓</a></div>
+<div class="chapter" id="software"><div class="kicker">Software &amp; testing</div><h2>How I direct AI-assisted builds.</h2></div>
+<div class="cards">
+<article id="macro"><small>TheMacroTracker · Android prototype</small><h3>A recipe can change. Yesterday’s log shouldn’t.</h3>
+<p>I defined an offline nutrition diary with saved foods, goals, summaries and JSON backups. One design question mattered most to me. If I edit a recipe today, what happens to the meal I logged last week?</p>
+<p>I directed Codex to preserve the nutrition values at the time of logging. The meal library covers measured portions, batches and saved restaurant meals. Backup work included reading the earlier format and recovering data.</p>
+<p>I ran the updated meal library in an Android emulator after syncing the React and TypeScript app through Capacitor. Real-device recovery, accessibility and interruption checks remain part of acceptance. This is a development build.</p></article>
+<article id="kit"><small>ETH9 Studio Developer Kit · v1.0</small><h3>Picking up where a session ended</h3>
+<p>I kept running into the same handoff problem. A new AI session could see an ambitious roadmap and assume that everything on it had already been built.</p>
+<p>I organized a reusable kit with separate instructions for the owner, planning chat and coding agent. It includes task templates, progress notes, a read-only checker and a setup script that previews changes.</p>
+<p>A handoff should say what changed, what must keep working, how to verify it and what remains open. The kit also separates Android acceptance from store-release checks. Adoption across projects still needs testing.</p></article>
+<article id="solisium"><small>Solisium · Calculator prototype</small><h3>Does the calculator match its source?</h3>
+<p>I chose Aragon’s Throne and Liberty workbook as a reference and asked for a detailed comparison of two builds. The source used different defense coefficients for minimum and average damage. The calculator displays that difference so someone checking the math can see it.</p>
+<p>Codex translated the formulas and compared 121 saved values across 11 examples, then checked 2,200 more results against the source formulas. The comparisons matched within rounding.</p>
+<p>The tool also estimates PvP thresholds, records trials and tracks earnings. Spreadsheet agreement checks the implementation. A player still needs to compare the model with current game behavior.</p></article>
+<article id="interface"><small>Daysi Keno · Interface development</small><h3>Testing a moving interface</h3>
+<p>For a browser and Android number game, I directed changes to the touch layout, full-screen display, artwork and motion. I wanted to review the presentation without changing the rules behind it.</p>
+<p>I asked for a separate Windows test view where different display states could be reproduced. The AI-assisted work included animation timing, reduced-motion support and checking how replacement art fit the available space.</p>
+<p>The project log records a visual review of 21 states and five layouts. I kept the presentation changes separate from scoring and saved progress. The project is paused.</p></article>
+<article id="petlog"><small>PetLogApp · Product discovery</small><h3>Two ways to keep a pet journal</h3>
+<p>I scoped a simple check-in for everyday observations and a more detailed history for owners tracking a recurring issue. The challenge was deciding how much to ask someone to enter each time.</p>
+<p>I outlined configurable fields, medication history, optional photos, weekly review and two printable report formats. The short report would summarize changes, while the detailed version would retain individual entries.</p>
+<p>The deliverable here is a product brief. I haven’t released an app or validated it for clinical use.</p></article>
+<article id="studio"><small>ETH9 Studio · Portfolio development</small><h3>Making the work inspectable</h3>
+<p>I asked for a portfolio where visitors could try an example rather than rely on a list of software names. I supplied the projects, chose the scope and reviewed the AI-assisted implementation.</p>
+<p>The first redesign compressed an oncology reference project into a general checklist description. I caught the omission and requested a separate case study, a clearer account of my role and visible project limitations.</p>
+<p>The page uses HTML, CSS and JavaScript on GitHub Pages. The sales queue uses fictional records and the tone generator runs in the browser. Both give visitors a way to change an input and inspect the result.</p></article></div><div class="casefoot"><a href="#directory">↑ Project index</a><a href="#lesson">Try the workshop ↓</a></div>
+<div class="chapter" id="lab"><div class="kicker">Home lab &amp; local AI</div><h2>What I set up and tested.</h2></div>
+<div class="cards">
+<article id="library"><small>Private networking · Working setup</small><h3>A media library away from home</h3>
+<p>I wanted to open my own library on my phone while the files stayed on my Windows computer. I configured a local Suwayomi service, organized the storage location and scheduled backups.</p>
+<p>I kept the application listening on the local machine and used Tailscale Serve to make it reachable through my private network. I confirmed that I could open the library remotely from my phone.</p>
+<p>This was a personal infrastructure project. A successful connection answered the access question. Restoring a backup is a separate test.</p></article>
+<article id="recovery"><small>Windows · Recovery planning</small><h3>Checking the copy before a rebuild</h3>
+<p>Before a Windows rebuild, I needed to preserve development projects, their Git history, application settings and media-server data across multiple drives.</p>
+<p>I inventoried the drives, separated the system disk from the backup locations and used a Robocopy comparison to check the project folders. I documented protected system files separately from the project data.</p>
+<p>The scoped comparison reported zero missing copies, mismatches or failures. I kept a recovery handoff with the restore order and remaining checks. File agreement alone can’t confirm that a restored service will start.</p></article>
+<article id="server"><small>Local game server · PowerShell &amp; MariaDB</small><h3>When only part of a server starts</h3>
+<p>I worked with an rAthena setup where several processes needed to start and stop together. A partially successful launch made it hard to tell what was actually running.</p>
+<p>I traced a script issue to a PowerShell version difference, switched the VS Code terminal to PowerShell 7 and worked through JSON record handling and UTF-8 path problems. I also set up read-only database access for inspection.</p>
+<p>I checked shutdown and restart, inspected a saved character record and later confirmed entry into the running server. Launcher and localization issues were tracked separately.</p></article>
+<article id="models"><small>Local inference · 8 GB GPU</small><h3>Which setting changed the wait?</h3>
+<p>I connected Ollama and Qwen to a local chat interface and explored context length, GPU usage, response behavior and tool calls. I wanted to understand what my hardware could handle.</p>
+<p>In one configuration, I observed a roughly 27-second response fall to about two seconds after turning off thinking mode. That changed how the model answered, too.</p>
+<p>I treated this as a debugging clue. I hadn’t held answer quality or repeated trials constant, so I wouldn’t present it as a general speed benchmark.</p></article></div><div class="casefoot"><a href="#directory">↑ Project index</a><a href="#lesson">Try the workshop ↓</a></div>
+<div class="chapter" id="creative"><div class="kicker">Creative production</div><h2>Comparing images, motion and print.</h2></div>
+<div class="cards">
+<article id="motion"><small>Nanashi · Music promo experiments</small><h3>A loop that survives a second look</h3>
+<p>After working on music promos in After Effects, I explored a local ComfyUI workflow for animating still artwork. The goal was to preserve the character and the colors while introducing subtle movement.</p>
+<p>I compared short renders, inspected the eyes and face at close range, and checked the last frame against the first for a visible jump. I tested SeedVR2 upscaling and compared color correction with the original.</p>
+<p>The work produced test clips, side-by-side crops and a candidate loop. A polished promotional release would still need creative approval.</p></article>
+<article id="training"><small>Image generation · LoRA experiment</small><h3>Choosing between six checkpoints</h3>
+<p>I trained a small image model adaptation using 13 images and OneTrainer on an 8 GB graphics card. I wanted to see how a subject’s appearance changed over the course of training.</p>
+<p>I inspected six saved training stages and used ComfyUI to review the outputs. I looked for features that held up across images and details that shifted unexpectedly.</p>
+<p>This gave me a set of outputs to compare and a clearer idea of the limits of the setup. Consistency across new images remained an open problem.</p></article>
+<article id="products"><small>E-commerce · Completed samples</small><h3>One background for a whole shop</h3>
+<p>Separate product photos had different surroundings. I chose a reference for color and texture, then directed AI-assisted edits to bring the images closer together.</p>
+<p>I compared the edited photos with the originals, paying attention to fine edges, shadows and identifying details. After reviewing a second example, I asked for the background alone as a reusable asset.</p>
+<p>The deliverables were edited examples and a standalone texture. The next photo can start with the same reference.</p></article>
+<article id="media"><small>Photography, print &amp; marketing</small><h3>Making work fit the medium</h3>
+<p>I supported print production and edited photographs in Photoshop for Pasadena Museum of History projects through a local print studio. I also assisted with wedding photography and created branding assets, including logo work.</p>
+<p>In automotive sales I produced promotional videos and social content, and worked on Instagram campaigns. I also supported independent music promotion through social advertising.</p>
+<p>A print image, a short video and a customer reply ask different things of the viewer. I start by deciding what someone should be able to see or do when they encounter the work.</p></article></div><div class="casefoot"><a href="#directory">↑ Project index</a><a href="#lesson">Try the workshop ↓</a></div>
 </section>
+<section class="wrap" id="lesson"><div class="kicker">Sample workshop · Small business</div>
+<h2>Can you trust this reply?</h2>
+<div class="feature lesson"><div><small>Practice exercise · Fictional request</small><h3>“Can you clean my office Friday for $180?”</h3>
+<p>The customer suggested the price. The calendar has an opening, but the team hasn’t confirmed the job. An AI draft says, “You’re all set for Friday at $180.”</p>
+<p><b>What would you do next?</b> Pick a response. Then change one fact and explain to a colleague how your answer would change.</p>
+<div class="choices"><button data-choice="0" aria-pressed="false">Send the draft</button><button data-choice="1" aria-pressed="false">Verify the booking and price</button><button data-choice="2" aria-pressed="false">Promise Friday only</button></div>
+<p id="feedback" role="status">Look for two commitments in the draft.</p></div>
+<div class="panel"><small>Take-home exercise</small><h3>A prompt to reuse</h3>
+<p id="prompt">Read this fictional customer inquiry and the approved business notes. List the customer’s requests, the facts the business has confirmed and anything still unknown. Draft a short reply. Only promise dates and prices explicitly confirmed by the business. Put any questions for staff in a separate checklist.</p>
+<p><b>Inquiry</b> · Can you clean my office Friday for $180?</p><p><b>Business notes</b> · A slot is open. No booking or price has been approved.</p>
+<button id="copyLesson">Copy prompt and example</button><small id="copied" role="status"></small></div></div>
+<p class="after"><b>How I’d teach it.</b> First we’d try this together. Then the owner would run a second example alone, this time with an approved price and an unconfirmed date. I’d ask them to point to the source for every promise before sending anything. The goal is for them to catch the mistake without me there.</p></section>
 <section id="approach" class="wrap two">
 <div><div class="kicker">How I work</div><h2>What would prove it works?</h2></div>
 <div><p>I start with one task someone can show me. What do they have to look up? Where do they hesitate? What would they check before trusting the result?</p><p>I use AI to explore options, draft instructions and write code. I decide what the tool should do and ask for tests against a familiar example. For the calculator, that meant checking individual values, because a plausible final number can hide a wrong formula.</p>
@@ -103,7 +206,7 @@
 <div><time>Earlier</time><span><b>Technical support and production</b>Geek Squad consultations, device repair, inventory systems, shipping and professional printing.</span></div>
 </div></section>
 <section id="community"><div class="wrap two"><div><div class="kicker">Pasadena &amp; greater Los Angeles</div><h2>Bring me a task you do every week.</h2></div>
-<div><p>I’m interested in helping local businesses with practical projects like an inventory checklist, a follow-up routine or a shared reference guide. I’d start with sample data, try the steps together and leave you with instructions you can reuse.</p>
+<div><p>I want to help independent businesses learn to use AI in their daily work. A first session could focus on one inventory checklist, a follow-up routine or a shared reference guide. I’d start with sample data, try the steps together and leave you with instructions you can reuse.</p>
 <a class="btn" href="https://github.com/AtomskDark/atomskdark.github.io/issues/new?title=Project%20idea">Suggest a project on GitHub <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;width:0.82em;height:0.82em"><path d="M2 14 14 2M3 2h11v11"/></svg></a><p style="font-size:14px;margin-top:12px">GitHub issues are public. Please leave out personal and customer information.</p></div></div></section>
 </main>
 <footer class="wrap"><b>ETH9 Studio · Oscar Comparan</b><a href="https://github.com/AtomskDark">GitHub <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;width:0.82em;height:0.82em"><path d="M2 14 14 2M3 2h11v11"/></svg></a><a href="#top">Back to top ↑</a></footer>
@@ -149,6 +252,24 @@ el('play').onclick=async()=>{
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
 render()
+})()
+</script>
+<script>
+(()=>{
+ const options=document.querySelectorAll('[data-choice]')
+ const answers=['The draft turns a request into two promises. The customer proposed the price and nobody confirmed the appointment. What could you safely acknowledge?','Yes. A safe reply could be “Thanks for the request. I’ll check the team’s availability and pricing. About how large is the office?” Keep the two internal checks out of the customer’s message.','An opening is different from a confirmed booking. You can acknowledge the preferred day and say you’ll check availability. The price also needs approval.']
+ options.forEach(button=>button.onclick=()=>{
+  options.forEach(item=>item.setAttribute('aria-pressed',String(item===button)))
+  document.getElementById('feedback').textContent=answers[Number(button.dataset.choice)]
+ })
+ document.getElementById('copyLesson').onclick=async()=>{
+  const guide=document.getElementById('prompt').parentElement
+  const status=document.getElementById('copied')
+  try{
+   await navigator.clipboard.writeText(Array.from(guide.querySelectorAll('p'),p=>p.textContent).join('\\n\\n'))
+   status.textContent='Copied to clipboard'
+  }catch{status.textContent='Select the prompt and both notes above to copy manually.'}
+ }
 })()
 </script>
 </body></html>
