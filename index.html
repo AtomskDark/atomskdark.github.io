@@ -266,7 +266,7 @@ render()
   const guide=document.getElementById('prompt').parentElement
   const status=document.getElementById('copied')
   try{
-   await navigator.clipboard.writeText(Array.from(guide.querySelectorAll('p'),p=>p.textContent).join('\\n\\n'))
+   await navigator.clipboard.writeText(Array.from(guide.querySelectorAll('p'),p=>p.textContent).join(String.fromCharCode(10,10)))
    status.textContent='Copied to clipboard'
   }catch{status.textContent='Select the prompt and both notes above to copy manually.'}
  }
